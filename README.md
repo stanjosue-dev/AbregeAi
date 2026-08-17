@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="brain.png" alt="AbregeAi Logo" width="80"/>
+<img src="icon128.png" alt="AbregeAi Logo" width="80"/>
 
 # AbregeAi
 
